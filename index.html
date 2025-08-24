@@ -1,0 +1,389 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Indian Timeline</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+  <style>
+    * {
+      box-sizing: border-box;
+      scroll-behavior: smooth;
+    }
+
+    body {
+      margin: 0;
+      font-family: 'Poppins', sans-serif;
+      background: linear-gradient(135deg, #f9f9f9, #e0f7fa);
+      color: #333;
+    }
+
+    header {
+      text-align: center;
+      padding: 3rem 1rem 2rem;
+      background: linear-gradient(135deg, #6a11cb, #2575fc);
+      color: white;
+    }
+
+    h1 {
+      margin: 0;
+      font-size: 2.8rem;
+      letter-spacing: 1px;
+    }
+
+    header p {
+      font-size: 1.2rem;
+      margin-top: 0.5rem;
+    }
+
+    .timeline {
+      position: relative;
+      max-width: 900px;
+      margin: 3rem auto;
+      padding: 2rem 0;
+    }
+
+    .timeline::after {
+      content: '';
+      position: absolute;
+      width: 6px;
+      background: linear-gradient(180deg, #00c6ff, #0072ff, #00f2fe, #7efff5, #d0ff00);
+      top: 0;
+      bottom: 0;
+      left: 50%;
+      margin-left: -3px;
+    }
+
+    .event {
+      padding: 1rem 2rem;
+      position: relative;
+      width: 50%;
+      opacity: 0;
+      transform: translateY(20px);
+      transition: all 0.6s ease-out;
+    }
+
+    .event.visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    .event::after {
+      content: '';
+      position: absolute;
+      width: 20px;
+      height: 20px;
+      background: radial-gradient(circle, #1e3c72 0%, #2a5298 100%);
+      top: 20px;
+      border-radius: 50%;
+      z-index: 1;
+    }
+
+    .left {
+      left: 0;
+    }
+
+    .left::after {
+      right: -10px;
+    }
+
+    .right {
+      left: 50%;
+    }
+
+    .right::after {
+      left: -10px;
+    }
+
+    .event-content {
+      background: #ffffff;
+      padding: 1.2rem;
+      border-radius: 12px;
+      box-shadow: 0 8px 20px rgba(33, 150, 243, 0.2);
+      position: relative;
+      border-left: 5px solid #2196f3;
+    }
+
+    .event-content:hover {
+      transform: scale(1.03);
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+      box-shadow: 0 12px 24px rgba(33, 150, 243, 0.3);
+      z-index: 10;
+    }
+
+    .event h3 {
+      margin: 0 0 0.5rem;
+      color: #1a237e;
+      font-size: 1.3rem;
+    }
+
+    @media screen and (max-width: 768px) {
+      .timeline::after {
+        left: 8px;
+      }
+
+      .event {
+        width: 100%;
+        padding-left: 3rem;
+        padding-right: 1rem;
+      }
+
+      .event::after {
+        left: 0;
+      }
+
+      .right, .left {
+        left: 0;
+      }
+    }
+    footer {
+  background: linear-gradient(135deg, #2575fc, #6a11cb);
+  color: white;
+  padding: 2rem 1rem;
+  text-align: center;
+  margin-top: 3rem;
+  font-size: 1rem;
+  border-top: 4px solid #00c6ff;
+}
+
+.footer-content p {
+  margin: 0.3rem 0;
+}
+
+  </style>
+</head>
+<body>
+<header>
+  <h1>Indian Timeline</h1>
+  <p>To know ourselves from 1700 AD to Present</p>
+</header>
+
+<div class="timeline">
+  <div class="event left"><div class="event-content">
+      <h3>1757-Battle of Plassey – British East India Company gains control</h3>
+      <p>The Battle of Plassey in 1757 marked the beginning of British colonial rule in India through betrayal and the decisive victory of the East India Company over the Nawab of Bengal.
+</p>
+    <a href="Battle of Plassey.html"> View More </a> <!-- Correct -->
+      </div></div>
+  <div class="event right"><div class="event-content">
+      <h3>1761-Third Battle of Panipat – major loss for Marathas</h3>
+      <p>The Third Battle of Panipat in 1761 was a devastating defeat for the Marathas, marking the collapse of their northern dominance and exposing the fragility of Indian unity.
+</p><a href="1761.html">View More</a></div></div>
+  <div class="event left"><div class="event-content">
+      <h3>1773-Regulating Act – Beginning of British political control</h3>
+      <p>The Regulating Act of 1773 marked the beginning of British political control in India by establishing parliamentary oversight over the East India Company's governance.
+</p><a href="1773.html">View More</a></div></div>
+  <!-- 4 -->
+  <div class="event right"><div class="event-content">
+      <h3>1818-End of Maratha Empire – British supremacy established</h3>
+      <p>The Maratha defeat in 1818 ended their empire and cemented British supremacy across India.
+</p><a href="1818.html">View More</a></div></div>
+  <!-- 5 -->
+  <div class="event left"><div class="event-content">
+      <h3>1853-First railway line in India (Bombay to Thane)</h3>
+      <p>In 1853, India’s first railway line was inaugurated between Bombay and Thane, marking the beginning of modern transportation and boosting British colonial trade and administration.</p><a href="1853.html">View More</a></div></div>
+  <!-- 6 -->
+  <div class="event right"><div class="event-content">
+      <h3>1857-First War of Independence (Sepoy Mutiny)</h3>
+      <p>The 1857 Sepoy Mutiny marked India’s first major uprising against British rule, leading to the end of East India Company control and the beginning of direct British governance.
+</p>
+      <a href="1857.html">View More</a>
+      </div></div>
+  <!-- 7 -->
+  <div class="event left"><div class="event-content">
+      <h3>1885-Formation of Indian National Congress</h3>
+      <p>The Indian National Congress was formed in 1885 as a platform for Indians to voice their political aspirations and initiate the struggle for self-rule under British colonial rule.</p><a href="1885.html">View More</a></div></div>
+  <!-- 8 -->
+  <div class="event right"><div class="event-content">
+      <h3>1919-Jallianwala Bagh Massacre</h3><p>The 1919 Jallianwala Bagh Massacre, where British troops brutally killed hundreds of unarmed Indians, marked a turning point in India’s fight for independence.
+</p><a href="1919.html">View More</a>
+      </div></div>
+  <!-- 9 -->
+  <div class="event left"><div class="event-content">
+      <h3>1920-Non-Cooperation Movement launched</h3>
+      <p>The 1920 Non-Cooperation Movement, led by Mahatma Gandhi, was a mass civil disobedience campaign urging Indians to boycott British institutions and goods, aiming to attain self-rule through nonviolent means.
+</p><a href="1920.html">View More</a></div></div>
+  <!-- 10 -->
+  <div class="event right"><div class="event-content">
+      <h3>1930-Dandi March (Salt Satyagraha)</h3>
+      <p>In 1930, Mahatma Gandhi led the Dandi March to protest the British salt tax, igniting mass civil disobedience across India.
+</p><a href="1930.html">View More</a>
+      </div></div>
+  <!-- 11 -->
+  <div class="event left"><div class="event-content">
+      <h3>1942-Quit India Movement</h3>
+      <p>In 1942, the Quit India Movement was launched by Mahatma Gandhi demanding an end to British rule, marking a decisive call for independence with mass protests and widespread arrests.
+</p><a href="1942.html">View More</a>
+      </div></div>
+  <!-- 12 -->
+  <div class="event right"><div class="event-content">
+      <h3>1947-Partition of India – Massive riots, 1M+ dead,Independence</h3>
+      <p>The 1947 Partition of India marked the end of British rule, leading to independence but causing one of history’s largest and bloodiest mass migrations, with over a million lives lost.
+</p><a href="1947.html">View More</a></div></div>
+  <!-- 13 -->
+  <div class="event left"><div class="event-content">
+      <h3>1950-India becomes a Republic (Jan 26)</h3>
+      <p>On January 26, 1950, India became a sovereign democratic republic with the adoption of its Constitution, marking a significant step in its journey as an independent nation.
+</p><a href="1950.html">View More</a>
+      </div></div>
+  <!-- 14 -->
+  <div class="event right"><div class="event-content">
+      <h3>1962-India-China War – Loss of Aksai Chin</h3>
+      <p>The 1962 India-China War resulted in a humiliating defeat for India and the loss of Aksai Chin to China.
+</p><a href="1962.html">View More</a>
+      </div></div>
+  <!-- 15 -->
+  <div class="event left"><div class="event-content">
+      <h3>1965-Second Indo-Pak War</h3>
+      <p>The 1965 Second Indo-Pak War was a major military conflict between India and Pakistan over Kashmir, ending in a stalemate and a ceasefire brokered by the Tashkent Agreement.
+</p><a href="1965.html">View More</a>
+      </div></div>
+  <!-- 16 -->
+  <div class="event right"><div class="event-content">
+      <h3>1971-Third Indo-Pak War – Creation of Bangladesh</h3>
+      <p>The 1971 Indo-Pak War led to India's decisive victory and the creation of Bangladesh.
+</p><a href="1971.html">View More</a>
+      </div></div>
+  <!-- 17 -->
+  <div class="event left"><div class="event-content">
+      <h3>1974-First nuclear test at Pokhran</h3>
+      <p>In 1974, India conducted its first successful nuclear test at Pokhran under the codename "Smiling Buddha," marking its entry into the group of nuclear-capable nations.
+</p><a href="1974.html">View More</a>
+      </div></div>
+  <!-- 18 -->
+  <div class="event right"><div class="event-content">
+      <h3>1975-Emergency declared by Indira Gandhi</h3>
+      <p>In 1975, Indira Gandhi declared Emergency, suspending civil liberties and imposing authoritarian rule across India.
+</p><a href="1975.html">View More</a>
+      </div></div>
+  <!-- 19 -->
+  <div class="event left"><div class="event-content">
+      <h3>1984-Operation Blue Star and assassination of Indira Gandhi,Anti-Sikh Riots	</h3>
+      <p>In 1984, Operation Blue Star was launched to remove militants from the Golden Temple, which led to Prime Minister Indira Gandhi's assassination by her Sikh bodyguards, sparking widespread and tragic anti-Sikh riots across India.
+</p><a href="1984.html">View More</a>
+      </div></div>
+  <!-- 20 -->
+  <div class="event right"><div class="event-content">
+      <h3>1987-Bofors Scandal</h3>
+      <p>The 1987 Bofors Scandal exposed high-level corruption in a defense deal, shaking public trust and tarnishing Rajiv Gandhi’s government.
+</p><a href="1987.html">View More</a></div></div>
+  <!-- 21 -->
+  <div class="event left"><div class="event-content">
+      <h3>1991-Assassination of Rajiv Gandhi,Economic Liberalization under Manmohan Singh</h3>
+      <p>In 1991, India faced a turning point with Rajiv Gandhi’s assassination and the launch of economic liberalization under Manmohan Singh.
+</p><a href="1991.html">View More</a>
+      </div></div>
+  <!-- 22 -->
+  <div class="event right"><div class="event-content">
+      <h3>1992-Babri Masjid demolition and riots</h3>
+      <p>In 1992, the demolition of the Babri Masjid in Ayodhya by Hindu activists led to widespread communal riots across India, marking a significant and tragic chapter in the nation's socio-political history.
+</p><a href="1992.html">View More</a>
+      </div></div>
+  <!-- 23 -->
+  <div class="event left"><div class="event-content">
+      <h3>1998-Pokhran-II nuclear tests</h3>
+      <p>India conducted the Pokhran-II nuclear tests in 1998, declaring itself a nuclear weapons state and reshaping regional security dynamics.
+</p><a href="1998.html">View More</a>
+      </div></div>
+  <!-- 24 -->
+  <div class="event right"><div class="event-content">
+      <h3>1999-Kargil War</h3>
+      <p>The 1999 Kargil War was a high-altitude conflict between India and Pakistan in the Kargil region of Jammu and Kashmir, where Indian armed forces successfully recaptured strategic peaks infiltrated by Pakistani soldiers and militants, showcasing India’s military resilience and international diplomatic maturity.
+</p><a href="1999.html">View More</a></div></div>
+  <!-- 25 -->
+  <div class="event left"><div class="event-content">
+      <h3>2001-Indian Parliament attack (terror)</h3>
+      <p>The 2001 Indian Parliament attack was a major terror strike thwarted by swift security action, leading to a strong counteroffensive and heightened Indo-Pak tensions.
+</p><a href="2001.html">View More</a>
+      </div></div>
+  <!-- 26 -->
+  <div class="event right"><div class="event-content">
+      <h3> 2002-Gujarat Riots</h3>
+      <p>The 2002 Gujarat Riots were a series of violent communal clashes that erupted after the burning of a train in Godhra, resulting in the deaths of over a thousand people, mostly from the Muslim community, and marking one of the darkest chapters of sectarian violence in independent India.
+</p><a href="2002.html">View More</a></div></div>
+  <!-- 27 -->
+  <div class="event left"><div class="event-content">
+      <h3>2004-Tsunami disaster – 10,000+ deaths</h3>
+      <p>The 2004 Indian Ocean tsunami devastated India’s eastern coast, killing over 10,000 people and prompting major disaster response reforms.
+</p><a href="2004.html">View More</a></div></div>
+  <!-- 28 -->
+  <div class="event right"><div class="event-content">
+      <h3>2008-26/11 Mumbai terror attacks</h3>
+      <p>The 26/11 Mumbai terror attacks in 2008 were a series of coordinated shootings and bombings by Pakistani terrorists, killing over 170 people and exposing major gaps in India’s security infrastructure.
+</p><a href="2008.html">View More</a>
+      </div></div>
+  <!-- 29 -->
+  <div class="event left"><div class="event-content">
+      <h3>2014-Mars Orbiter Mission success</h3>
+      <p>In 2014, India achieved a historic milestone by successfully launching and placing its Mars Orbiter Mission (Mangalyaan) into orbit around Mars, becoming the first Asian country to do so and the first in the world to succeed in its maiden attempt.
+</p><a href="2014.html">View More</a></div></div>
+  <!-- 30 -->
+  <div class="event right"><div class="event-content">
+      <h3>Demonetization</h3>
+      <p>In 2016, India demonetized ₹500 and ₹1,000 notes to combat black money, corruption, and counterfeit currency.
+</p><a href="2016.html">View More</a>
+      </div></div>
+  <!-- 31 -->
+  <div class="event left"><div class="event-content">
+      <h3>2019-Abrogation of Article 370 (J&K status removed)</h3>
+      <p>In 2019, the Government of India abrogated Article 370, revoking Jammu and Kashmir’s special status and reorganizing it into two Union Territories—Jammu & Kashmir and Ladakh—marking a historic shift in the region's constitutional and political framework.
+</p><a href="2019.html">View More</a>
+      </div></div>
+  <!-- 32 -->
+  <div class="event right"><div class="event-content">
+      <h3>2020-COVID-19 pandemic begins – nationwide lockdown</h3>
+      <p>In 2020, India imposed a historic nationwide lockdown to combat the COVID-19 pandemic, reshaping daily life and testing national resilience.
+</p><a href="2020.html">View More</a></div></div>
+  <!-- 33 -->
+  <div class="event left"><div class="event-content">
+      <h3>2021-India's massive COVID vaccination drive</h3>
+      <p>In 2021, India launched one of the world's largest COVID-19 vaccination drives, administering billions of doses to fight the pandemic and safeguard its vast population.
+</p><a href="2021.html">View More</a></div></div>
+  <!-- 34 -->
+  <div class="event right"><div class="event-content">
+      <h3>2022-Agnipath scheme protests</h3>
+      <p>The 2022 Agnipath scheme sparked nationwide protests over short-term military recruitment and lack of post-service benefits.
+</p><a href="2022.html">View More</a>
+      </div></div>
+  <!-- 35 -->
+  <div class="event left"><div class="event-content">
+      <h3>2023-G20 Presidency held by India</h3>
+      <p>India’s 2023 G20 Presidency in New Delhi achieved global milestones—100% consensus declaration, African Union membership, biofuel alliance, and a major continental economic corridor—reflecting its rise on the world stage.
+
+</p><a href="2023.html">View More</a>
+      </div></div>
+  <!-- 36 -->
+  <div class="event right"><div class="event-content">
+      <h3>2024-Largest democratic election in the world</h3>
+      <p>The 2024 election, with over 640 million voters across 543 constituencies, was the largest democratic exercise ever, highlighting India’s enduring electoral vitality.</p><a href="2024.html">View More</a>
+      </div></div>
+  <!-- 37 -->
+  <div class="event left"><div class="event-content">
+      <h3>2025-Pahalgam Attack</h3>
+      <p>Post-Pahalgam, India's "Operation SINDOOR" delivered a sharp, multi-domain counter-attack into Pakistan, marking a significant escalation in its anti-terrorism stance.</p><a href="2025.html">View More</a></div></div>
+
+</div>
+<footer>
+  <div class="footer-content">
+    <p>&copy; Indian Timeline.</p>
+    <p>Made with ❤️ to educate and inform by Sai Charan.</p>
+  </div>
+</footer>
+
+<script>
+  const events = document.querySelectorAll('.event');
+  const animateOnScroll = () => {
+    const trigger = window.innerHeight * 0.85;
+    events.forEach(event => {
+      const rect = event.getBoundingClientRect();
+      if (rect.top < trigger) {
+        event.classList.add('visible');
+      }
+    });
+  };
+  window.addEventListener('scroll', animateOnScroll);
+  window.addEventListener('load', animateOnScroll);
+</script>
+
+</body>
+</html>
